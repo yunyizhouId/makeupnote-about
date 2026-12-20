@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://yunyizhouid.github.io/makeupnote-about/sitemap.xml
+Sitemap: https://makeupnote.pages.dev/sitemap.xml
