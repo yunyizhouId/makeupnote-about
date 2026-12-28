@@ -5,13 +5,13 @@
 <title>MakeupNote｜個人講師の振替クレジット台帳（欠席→振替残数→期限を自動計算）</title><meta name="description" content="ピアノ・語学・学習塾など個人講師のための振替専用台帳。欠席を10秒で記録し、振替可能回数と期限を自動計算。保護者はアプリ不要、生徒10人まで無料、データは端末内保存。">
 <link rel="canonical" href="https://makeupnote.pages.dev/">
 <link rel="alternate" hreflang="ja" href="https://makeupnote.pages.dev/">
-<link rel="alternate" hreflang="en" href="https://makeupnote.pages.dev/en.html">
-<link rel="alternate" hreflang="pt-BR" href="https://makeupnote.pages.dev/pt.html">
-<link rel="alternate" hreflang="es" href="https://makeupnote.pages.dev/es.html">
-<link rel="alternate" hreflang="hi" href="https://makeupnote.pages.dev/hi.html">
-<link rel="alternate" hreflang="zh-Hans" href="https://makeupnote.pages.dev/zh.html">
-<link rel="alternate" hreflang="zh-Hant" href="https://makeupnote.pages.dev/zh-tw.html">
-<link rel="alternate" hreflang="x-default" href="https://makeupnote.pages.dev/en.html">
+<link rel="alternate" hreflang="en" href="https://makeupnote.pages.dev/en">
+<link rel="alternate" hreflang="pt-BR" href="https://makeupnote.pages.dev/pt">
+<link rel="alternate" hreflang="es" href="https://makeupnote.pages.dev/es">
+<link rel="alternate" hreflang="hi" href="https://makeupnote.pages.dev/hi">
+<link rel="alternate" hreflang="zh-Hans" href="https://makeupnote.pages.dev/zh">
+<link rel="alternate" hreflang="zh-Hant" href="https://makeupnote.pages.dev/zh-tw">
+<link rel="alternate" hreflang="x-default" href="https://makeupnote.pages.dev/en">
 <meta property="og:type" content="website"><meta property="og:title" content="MakeupNote｜個人講師の振替クレジット台帳（欠席→振替残数→期限を自動計算）"><meta property="og:description" content="ピアノ・語学・学習塾など個人講師のための振替専用台帳。欠席を10秒で記録し、振替可能回数と期限を自動計算。保護者はアプリ不要、生徒10人まで無料、データは端末内保存。"><meta property="og:url" content="https://makeupnote.pages.dev/">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "MakeupNote", "applicationCategory": "BusinessApplication", "operatingSystem": "Web, Android, Windows, macOS", "url": "https://yunyizhouid.github.io/makeupnote/", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "保護者にアプリを入れてもらう必要はありますか？", "acceptedAnswer": {"@type": "Answer", "text": "ありません。残回数と期限入りの文面をコピーして、普段の連絡手段で送る形です。"}}, {"@type": "Question", "name": "講師都合の休講はどう数えますか？", "acceptedAnswer": {"@type": "Answer", "text": "講師都合の振替は生徒都合と分けて記録し、月上限には数えません。"}}, {"@type": "Question", "name": "データはどこに保存されますか？", "acceptedAnswer": {"@type": "Answer", "text": "この端末内です。サーバーへは送信されません（外部通信はライセンス確認と、クッキーなしの訪問数計測のみです。生徒データは送信されません）。アプリ／ブラウザのデータ削除で消えるため、バックアップ書き出しをおすすめします。"}}, {"@type": "Question", "name": "月謝の請求や決済もできますか？", "acceptedAnswer": {"@type": "Answer", "text": "できません。支払済み／未払いの記録だけです。お金の移動には関わりません。"}}]}</script>
@@ -22,7 +22,7 @@ h1{font-size:32px;line-height:1.3;margin:10px 0}h2{margin-top:36px}.lead{font-si
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:#fff;border:1px solid #e3ded2;border-radius:16px;padding:18px}
 .card h3{margin:0 0 6px}nav a{color:#fff;opacity:.9}footer{color:#66706a;font-size:14px;padding:36px 0}
 @media(max-width:680px){.grid{grid-template-columns:1fr}h1{font-size:25px}}</style></head><body>
-<header><div class="wrap"><nav><a href="./">ja</a> · <a href="en.html">en</a> · <a href="pt.html">pt-BR</a> · <a href="es.html">es</a> · <a href="hi.html">hi</a> · <a href="zh.html">zh</a> · <a href="zh-tw.html">zh-TW</a></nav><p><strong>MakeupNote</strong></p><h1>振替、あと何回残ってる？を10秒で答える台帳</h1><p class="lead">MakeupNoteは総合教室管理ではありません。欠席→振替可能回数→期限切れだけを正確に数える、個人講師のための小さな台帳です。</p>
+<header><div class="wrap"><nav><a href="./">ja</a> · <a href="en">en</a> · <a href="pt">pt-BR</a> · <a href="es">es</a> · <a href="hi">hi</a> · <a href="zh">zh</a> · <a href="zh-tw">zh-TW</a></nav><p><strong>MakeupNote</strong></p><h1>振替、あと何回残ってる？を10秒で答える台帳</h1><p class="lead">MakeupNoteは総合教室管理ではありません。欠席→振替可能回数→期限切れだけを正確に数える、個人講師のための小さな台帳です。</p>
 <a class="btn" href="https://yunyizhouid.github.io/makeupnote/">Web版を開く（無料）</a><p>生徒10人まで無料。Pro（買い切り 5 USD／810円）で生徒無制限＋CSV書き出し。</p></div></header>
 <main class="wrap">
 <h2 id="download">ダウンロードして、端末でも使えます</h2><p>Web版だけでなく、Android・Windows・Macでも使えます。どの版も生徒10人まで無料で、Polarで購入したライセンスキーを入れると生徒無制限＋CSV書き出しが使えます。生徒データは端末内に保存されます。</p><div class="grid">
@@ -32,6 +32,6 @@ h1{font-size:32px;line-height:1.3;margin:10px 0}h2{margin-top:36px}.lead{font-si
 </div><p>無料／有料の違いはWeb版と同じです。JSONバックアップでWeb版と端末版のあいだを持ち運べます。</p>
 <h2>MakeupNote</h2><div class="grid"><div class="card"><h3>欠席を10秒で記録</h3><p>生徒・日付・理由を選ぶだけ。事前連絡あり／直前・無断／講師都合を分けて数えます。</p></div><div class="card"><h3>期限切れを自動計算</h3><p>振替の有効期限（14〜90日）と月上限をあなたのルールで設定。期限7日以内の振替が一覧で分かります。</p></div><div class="card"><h3>保護者はアプリ不要</h3><p>残回数と期限を入れた丁寧な文面をコピーして、LINEやWhatsAppなど普段の連絡手段で送れます。自動送信はしません。</p></div><div class="card"><h3>月謝の支払いチェック</h3><p>今月支払済み／未払いをワンタップで記録。請求・決済代行はしません。</p></div><div class="card"><h3>データは端末内保存</h3><p>生徒データはサーバーへ送りません。バックアップの書き出し・読み込みに対応。</p></div><div class="card"><h3>7言語対応</h3><p>日本語・English・Português・Español・हिन्दी・简体中文・繁體中文。</p></div></div>
 <h2>FAQ</h2><h3>保護者にアプリを入れてもらう必要はありますか？</h3><p>ありません。残回数と期限入りの文面をコピーして、普段の連絡手段で送る形です。</p><h3>講師都合の休講はどう数えますか？</h3><p>講師都合の振替は生徒都合と分けて記録し、月上限には数えません。</p><h3>データはどこに保存されますか？</h3><p>この端末内です。サーバーへは送信されません（外部通信はライセンス確認と、クッキーなしの訪問数計測のみです。生徒データは送信されません）。アプリ／ブラウザのデータ削除で消えるため、バックアップ書き出しをおすすめします。</p><h3>月謝の請求や決済もできますか？</h3><p>できません。支払済み／未払いの記録だけです。お金の移動には関わりません。</p><h3>別のブラウザや端末でも有料機能を使えますか？</h3><p>はい。購入すると、ライセンスキーがメールで届きます。アプリにそのキーを入力すると有料機能が解放されます。会員登録は不要です。別のブラウザ、別のパソコン、スマホでも、同じキーを入れ直せば解放でき、再購入は不要です。キーは購入メールにしか記載されていないので、大切に保管してください。</p>
-<p><a href="guide-ja.html">振替ルールの決め方ガイド｜事前連絡・有効期限・月上限</a> · <a href="privacy.html">Privacy</a></p>
+<p><a href="guide-ja">振替ルールの決め方ガイド｜事前連絡・有効期限・月上限</a> · <a href="privacy">Privacy</a></p>
 </main><footer class="wrap">MakeupNote — makeup credit ledger for private teachers.</footer>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "b7450db15dc746a78378b82c6b007d84"}'></script><!-- End Cloudflare Web Analytics --></body></html>
